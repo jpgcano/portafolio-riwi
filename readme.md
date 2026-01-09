@@ -6,7 +6,7 @@ Aquí tienes un archivo `README.md` profesional y bien estructurado para tu port
 
 Este proyecto es un portafolio personal moderno y responsivo, diseñado para mostrar habilidades de desarrollo de software, proyectos destacados y una sección interactiva de mascotas. Ha sido construido siguiendo principios de diseño limpio, accesibilidad y dinamismo.
 
-🔗 **Link del proyecto:** [COLOCA AQUÍ TU ENLACE, EJ: [https://tu-usuario.github.io/portafolio](https://www.google.com/search?q=https://tu-usuario.github.io/portafolio)]
+🔗 **Link del proyecto:** https://jpgcano.github.io/portafolio-riwi/
 
 ---
 
