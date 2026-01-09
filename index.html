@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Profesional</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo-container">
+            <span class="logo-text">PORTAFOLIO</span>
+        </div>
+        <nav class="nav">
+            <ul class="list-nav">
+                <li><a href="#sobre_mi" class="nav-link">Sobre mí</a></li>
+                <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                <li><a href="mascotas.html" class="nav-link highlight">Mascotas 🐾</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="sobre_mi" id="sobre_mi">
+            <div class="sobre_mi_container">
+                <div class="sobre_mi_contenido">
+                    <h2>Sobre mí</h2>
+                    <p><strong>Analista y Desarrollador de Software</strong> apasionado por crear soluciones tecnológicas eficientes.</p>
+                    <p id="parrafo-bio">Con experiencia en sistemas, soporte técnico y automatización RPA con Rocketbot. Mi enfoque combina diagnóstico técnico con programación en Python para optimizar procesos y facilitar el trabajo administrativo.</p>
+                    <div class="habilidades">
+                        <span>#Python</span> <span>#PHP</span> <span>#JavaScript</span> <span>#RPA</span> <span>#SQL</span>
+                    </div>
+                    <button id="btn-cambiar-texto" class="btn-secundario">Ver más detalles</button>
+                </div>
+                <div class="sobre_mi_imagen">
+                    <img src="https://via.placeholder.com/300" alt="Foto de perfil" class="perfil-img">
+                </div>
+            </div>
+        </section>
+
+        <section class="proyectos" id="proyectos">
+            <h2 class="titulo-seccion">Mis Proyectos</h2>
+            <div class="grid-proyectos">
+                <article class="card">
+                    <h3>CRUD-ejemplo</h3>
+                    <p>Sistema en PHP para gestión de bases de datos con operaciones básicas.</p>
+                </article>
+                <article class="card">
+                    <h3>Books</h3>
+                    <p>Aplicación de catálogo demostrando lógica de servidor y formularios dinámicos.</p>
+                </article>
+                <article class="card">
+                    <h3>Juego de Adivinanza</h3>
+                    <p>Desarrollo interactivo en JavaScript con manejo de DOM y eventos.</p>
+                </article>
+                <article class="card">
+                    <h3>Barberia Alura</h3>
+                    <p>Maquetación profesional con enfoque en interfaces limpias.</p>
+                </article>
+                <article class="card">
+                    <h3>Desafío Encriptar</h3>
+                    <p>Solución orientada a seguridad básica y manipulación de texto.</p>
+                </article>
+                <article class="card">
+                    <h3>Flex-box AluraVideo</h3>
+                    <p>Diseño responsivo y organización visual mediante contenedores Flexbox.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="contacto" id="contacto">
+            <div class="contacto-container">
+                <h2>Contacto</h2>
+                <p>¿Tienes un proyecto en mente? ¡Hablemos!</p>
+                <form action="#" class="form-moderno" id="contact-form">
+                    <div class="input-group">
+                        <input type="text" id="nombre" name="nombre" required placeholder=" ">
+                        <label for="nombre">Nombre Completo</label>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="email" name="email" required placeholder=" ">
+                        <label for="email">Correo Electrónico</label>
+                    </div>
+                    <div class="input-group">
+                        <textarea id="mensaje" name="mensaje" rows="5" required placeholder=" "></textarea>
+                        <label for="mensaje">Tu Mensaje</label>
+                    </div>
+                    <button type="submit" class="btn-enviar" id="btn-enviar">
+                        Enviar Mensaje <span>🚀</span>
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer style="text-align: center; padding: 2rem; color: #888;">
+        <p>&copy; 2024 Portafolio Personal - Todos los derechos reservados</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
